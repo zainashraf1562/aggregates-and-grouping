@@ -34,7 +34,7 @@ group by categoryid;
 SELECT supplierid, COUNT(*)
 FROM products
 GROUP BY supplierid
-HAVING COUNT(*) <=5;
+HAVING COUNT(*) >=5;
 
 -- 9
 SELECT productid, productname, unitprice * unitsinstock as invenPrice 
